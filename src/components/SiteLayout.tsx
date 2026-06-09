@@ -45,7 +45,7 @@ export function SiteLayout({ children }: { children: React.ReactNode }) {
 
   return (
     <div className="min-h-screen flex flex-col">
-      <header className="bg-background border-b border-border sticky top-0 z-50">
+      <header className="bg-white border-b border-border sticky top-0 z-50">
         <div className="max-w-7xl mx-auto px-4 lg:px-8 py-4 flex items-center justify-between gap-4">
           <Link to="/" className="flex items-center gap-3">
             <img src={logo} alt="SIS logo" className="h-12 w-12 object-contain" width={48} height={48} />
@@ -79,7 +79,7 @@ export function SiteLayout({ children }: { children: React.ReactNode }) {
           </div>
         </div>
         {open && (
-          <div className="lg:hidden border-t bg-background">
+          <div className="lg:hidden border-t bg-white">
             <div className="px-4 py-3 flex flex-col gap-3">
               {navLinks.map((l) => (
                 <Link key={l.to} to={l.to} onClick={() => setOpen(false)} className="text-xs font-semibold tracking-wider py-2">

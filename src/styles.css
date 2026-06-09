@@ -44,47 +44,47 @@
   --radius: 0;
 
   /* ════════════════════════════════
-     LUXURY EDITORIAL × BEIGE-MAROON
+     KHKI × MAROON THEME
      ════════════════════════════════ */
 
   /* --- Base --- */
-  --background: #F9F8F6;         /* Warm alabaster — like expensive paper */
-  --foreground: #1A1A1A;         /* Rich charcoal — sophisticated dark */
+  --background: #F0E8D8;         /* Light khaki — warm earthy */
+  --foreground: #2D1B14;         /* Warm dark brown */
 
   /* --- Surface --- */
-  --card: #FFFFFF;                /* Pure white — card lift from beige bg */
-  --card-foreground: #1A1A1A;
-  --popover: #FFFFFF;
-  --popover-foreground: #1A1A1A;
+  --card: #F8F2E8;                /* Warm cream */
+  --card-foreground: #2D1B14;
+  --popover: #F8F2E8;
+  --popover-foreground: #2D1B14;
 
   /* --- Primary: Rich Maroon --- */
   --primary: #7B2D2D;            /* Signature maroon */
-  --primary-foreground: #F9F8F6;  /* Warm off-white */
+  --primary-foreground: #F5EDE0;  /* Warm off-white */
 
-  /* --- Secondary: Light Beige --- */
-  --secondary: #EBE5DE;          /* Pale taupe — subtle surface */
-  --secondary-foreground: #1A1A1A;
+  /* --- Secondary: Khaki --- */
+  --secondary: #D6C4A0;          /* Khaki tan */
+  --secondary-foreground: #2D1B14;
 
   /* --- Muted --- */
-  --muted: #F0ECE7;              /* Warm muted beige */
-  --muted-foreground: #6C6863;   /* Warm grey */
+  --muted: #E6DCC8;              /* Light khaki */
+  --muted-foreground: #6B5D4D;   /* Warm gray-brown */
 
   /* --- Accent: Warm Gold --- */
-  --accent: #D4AF37;             /* Metallic gold */
+  --accent: #C49A3C;             /* Warm gold */
   --accent-foreground: #FFFFFF;
 
   /* --- Destructive --- */
   --destructive: #8B2D2D;
-  --destructive-foreground: #F9F8F6;
+  --destructive-foreground: #F5EDE0;
 
   /* --- Border / Input / Ring --- */
-  --border: #E0D8D0;             /* Warm beige border */
-  --input: #E0D8D0;
+  --border: #CBBBA0;             /* Khaki border */
+  --input: #CBBBA0;
   --ring: #7B2D2D;               /* Maroon ring */
 
   /* --- Custom (bg-navy, text-gold, etc.) --- */
   --navy: #3A1515;               /* Deep maroon — for dark sections */
-  --gold: #D4AF37;               /* Metallic gold — for accents */
+  --gold: #C49A3C;               /* Warm gold */
 }
 
 @layer base {
